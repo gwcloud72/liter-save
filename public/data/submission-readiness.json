@@ -1,7 +1,7 @@
 {
   "project": "liter-save",
   "title": "리터세이브",
-  "generatedAt": "2026-11-28T23:25:02.614Z",
+  "generatedAt": "2026-11-29T15:07:41.877Z",
   "portfolioPosition": "실생활 가격 비교, 지도/길찾기, 50L 절약액 UX를 보여주는 프로젝트",
   "liveDemo": "https://gwcloud72.github.io/liter-save/",
   "repository": "https://github.com/gwcloud72/liter-save",
@@ -43,7 +43,7 @@
     {
       "name": "가격 기준시각",
       "status": "pass",
-      "detail": "2026.11.29 08:22, 0.0시간 전"
+      "detail": "2026.11.30 24:04, 0.0시간 전"
     },
     {
       "name": "가격 이력",

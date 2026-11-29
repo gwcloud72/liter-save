@@ -2,21 +2,11 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-11-28T23:24:55.351Z",
+    "updatedAt": "2026-11-29T15:07:35.990Z",
     "queryCount": 4,
     "itemCount": 16
   },
   "items": [
-    {
-      "id": "fc1c115cd1a85d0f",
-      "title": "주유소 기름값 2주 연속 하락…휘발유 평균 2011원대",
-      "summary": "30일 한국석유공사 유가정보시스템 오피넷(Opinet)에 따르면 5월 넷째 주 전국 주유소 휘발유 평균 판매 가격은 리터당 2011.1원으로 전주보다 0.2원 하락했다. 경유 평균 판매 가격도 전주보다 0.2원 내린 리터당 2005.7원을...",
-      "source": "hansbiz.co.kr",
-      "publishedAt": "2026-05-30T00:02:00.000Z",
-      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=841574",
-      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=841574",
-      "keyword": "휘발유"
-    },
     {
       "id": "2ce92464417f443d",
       "title": "15년째 법정 문턱 넘지 못한 정유사 가격담합 의혹 — 검찰은 대표 폰부...",
@@ -165,6 +155,16 @@
       "publishedAt": "2026-11-04T22:48:00.000Z",
       "link": "https://www.todayenergy.kr/news/articleView.html?idxno=305124",
       "originallink": "https://www.todayenergy.kr/news/articleView.html?idxno=305124",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "49d9991a90e4d470",
+      "title": "경기 물가 2%대로 내려왔지만…기름값은 14.8% 뛰었다",
+      "summary": "10월 석유류 가격은 지난해 같은 달보다 14.8% 올랐다. 품목별로는 경유가 19.9%로 가장 높은 상승률을 보였다. 취사용 LPG 16.7%, 자동차용 LPG 15.0%, 등유 13.6%, 휘발유 11.7% 등도 두 자릿수 상승률을 기록했다. 특히...",
+      "source": "news1.kr",
+      "publishedAt": "2026-11-06T22:00:00.000Z",
+      "link": "https://n.news.naver.com/mnews/article/421/0009275592?sid=102",
+      "originallink": "https://www.news1.kr/local/gyeonggi/6345903",
       "keyword": "휘발유"
     }
   ]
