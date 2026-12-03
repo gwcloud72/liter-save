@@ -1,7 +1,7 @@
 {
   "mode": "fred",
   "source": "FRED / U.S. Energy Information Administration",
-  "updatedAt": "2026-12-02T01:17:32.232Z",
+  "updatedAt": "2026-12-03T06:19:17.220Z",
   "notice": "국제유가는 국내 주유소 가격 해석을 돕기 위한 참고 지표입니다.",
   "items": [
     {
@@ -9,10 +9,10 @@
       "name": "Brent",
       "seriesId": "DCOILBRENTEU",
       "unit": "USD per barrel",
-      "date": "2026-11-24",
-      "price": 91.8,
-      "previousPrice": 91.2,
-      "change": 0.6,
+      "date": "2026-12-01",
+      "price": 98.28,
+      "previousPrice": 99.13,
+      "change": -0.85,
       "strategy": "api"
     },
     {
@@ -20,35 +20,15 @@
       "name": "WTI",
       "seriesId": "DCOILWTICO",
       "unit": "USD per barrel",
-      "date": "2026-11-24",
-      "price": 82.24,
-      "previousPrice": 81.42,
-      "change": 0.82,
+      "date": "2026-12-01",
+      "price": 86.72,
+      "previousPrice": 82.77,
+      "change": 3.95,
       "strategy": "api"
     }
   ],
   "history": {
     "brent": [
-      {
-        "date": "2026-06-09",
-        "price": 94.15
-      },
-      {
-        "date": "2026-06-10",
-        "price": 95.73
-      },
-      {
-        "date": "2026-06-11",
-        "price": 92.84
-      },
-      {
-        "date": "2026-06-12",
-        "price": 88.64
-      },
-      {
-        "date": "2026-06-15",
-        "price": 84.36
-      },
       {
         "date": "2026-06-16",
         "price": 80.5
@@ -508,25 +488,29 @@
       {
         "date": "2026-11-24",
         "price": 91.8
+      },
+      {
+        "date": "2026-11-25",
+        "price": 96.11
+      },
+      {
+        "date": "2026-11-26",
+        "price": 98.14
+      },
+      {
+        "date": "2026-11-27",
+        "price": 99.91
+      },
+      {
+        "date": "2026-11-30",
+        "price": 99.13
+      },
+      {
+        "date": "2026-12-01",
+        "price": 98.28
       }
     ],
     "wti": [
-      {
-        "date": "2026-06-05",
-        "price": 94.32
-      },
-      {
-        "date": "2026-06-08",
-        "price": 95
-      },
-      {
-        "date": "2026-06-09",
-        "price": 91.9
-      },
-      {
-        "date": "2026-06-10",
-        "price": 93.68
-      },
       {
         "date": "2026-06-11",
         "price": 91.58
@@ -990,6 +974,22 @@
       {
         "date": "2026-11-24",
         "price": 82.24
+      },
+      {
+        "date": "2026-11-25",
+        "price": 84.02
+      },
+      {
+        "date": "2026-11-27",
+        "price": 83.44
+      },
+      {
+        "date": "2026-11-30",
+        "price": 82.77
+      },
+      {
+        "date": "2026-12-01",
+        "price": 86.72
       }
     ]
   },
