@@ -2,21 +2,11 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-05T23:53:02.882Z",
+    "updatedAt": "2026-12-06T15:19:07.958Z",
     "queryCount": 4,
     "itemCount": 16
   },
   "items": [
-    {
-      "id": "2ce92464417f443d",
-      "title": "15년째 법정 문턱 넘지 못한 정유사 가격담합 의혹 — 검찰은 대표 폰부...",
-      "summary": "휘발유 가격이 일주일 만에 200원 폭등했다고 밝혔다. 국민 피해 규모는 14조원대에 이른다고도 했다. 대검찰청에는 엄정 대응을 지시했다고 했다. ■ 자영주유소만...",
-      "source": "breaknews.com",
-      "publishedAt": "2026-06-21T01:32:00.000Z",
-      "link": "http://www.breaknews.com/1215693",
-      "originallink": "http://www.breaknews.com/1215693",
-      "keyword": "휘발유"
-    },
     {
       "id": "ffb249f445f6951b",
       "title": "석유 최고가격 인하, 충북 기름값 내림세",
@@ -98,26 +88,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "9e6e7ebd6c028c56",
-      "title": "기름값 잡으려다 알뜰주유소 타격…석유 최고가격제의 역설",
-      "summary": "간 가격 경쟁력 차이가 줄어들면서 알뜰주유소가 타격을 받았다\"고 말했다. 소비자 간 정책 수혜 불균형도 과제로 꼽혔다. 에너지경제연구원에 따르면 지난 3월 27일부터 9월까지 유류세 추가 인하 효과는 휘발유 약...",
-      "source": "greened.kr",
-      "publishedAt": "2026-11-24T09:44:00.000Z",
-      "link": "https://www.greened.kr/news/articleView.html?idxno=355463",
-      "originallink": "https://www.greened.kr/news/articleView.html?idxno=355463",
-      "keyword": "휘발유"
-    },
-    {
-      "id": "a245f051e6ebcde1",
-      "title": "[현장] 호르무즈가 깨운 'K-석유안보'…2035년 중동산 원유 의존도 50%로...",
-      "summary": "◆ 기름값 방어 나선 정부…소득별 정책 수혜 격차는 과제 ▲장태훈 에너지경제연구원 석유정책연구실... 정부는 석유제품 최고가격제와 유류세 인하, 착한주유소 운영 등 공급부터 소매까지 가격 안정 대책을 마련했다....",
-      "source": "megaeconomy.co.kr",
-      "publishedAt": "2026-11-24T23:06:00.000Z",
-      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065613791975395",
-      "originallink": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065613791975395",
-      "keyword": "유류세"
-    },
-    {
       "id": "9e99065665f8515d",
       "title": "물가는 잡았지만... 9개월째 이어진 '석유 최고가격제' 언제까지 끌고 ...",
       "summary": "27일 정부와 업계에 따르면 현재 정유사의 주유소·대리점 공급 최고가격은 리터당 휘발유 1,784원, 경유 1... 유류세 인하에 따른 세수 감소분 3조3,658억원까지 합치면 유가 대응 재정은 약 9조원에 이른다. 정부는 다음 주...",
@@ -165,6 +135,36 @@
       "publishedAt": "2026-11-29T06:02:00.000Z",
       "link": "https://n.news.naver.com/mnews/article/029/0003061721?sid=101",
       "originallink": "https://www.dt.co.kr/article/12097815?ref=naver",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "ad32a146ad744695",
+      "title": "충북 휘발유 값 '26주 연속' 완만한 내림세",
+      "summary": "한국석유공사 유가정보시스템 오피넷(Opinet)에 따르면 29일 충북 휘발유 가격은 ℓ당 1천860.85원이다.... 78달러, 국제 경유가격은 139.09달러다. 국제 유가 변동은 통상 2~3주 가량 차이를 두고 국내 주유소 가격에...",
+      "source": "inews365.com",
+      "publishedAt": "2026-11-29T06:08:00.000Z",
+      "link": "https://www.inews365.com/news/article.html?no=945745",
+      "originallink": "https://www.inews365.com/news/article.html?no=945745",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "3066905b8c883899",
+      "title": "국제 휘발유값 35% 떨어졌는데 대구는 고작 2원↓…최고가격제의 역설",
+      "summary": "국제 석유제품 가격이 큰 폭으로 떨어지고 있지만 대구지역 기름값은 좀처럼 내려가지 않고 있다. 국제... 주유소 판매가격도 비슷한 양상이다. 10월 넷째 주부터 11월 넷째 주까지 대구지역 고급휘발유 가격은 ℓ당 52....",
+      "source": "imaeil.com",
+      "publishedAt": "2026-11-30T05:56:00.000Z",
+      "link": "https://n.news.naver.com/mnews/article/088/0001043086?sid=101",
+      "originallink": "https://www.imaeil.com/page/view/2026113014163457390",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "560460f91113975d",
+      "title": "유류세 인하 내년 1월까지 두 달 연장… 휘발유 리터당 122원",
+      "summary": "수송용 유류세 인하 조치가 내년 1월 31일까지 두 달간 추가 연장되면서 운전자들의 기름값 부담이 당분간... 유가정보 서비스 오피넷을 통해 인근 주유소 가격을 비교하며 합리적인 주유 계획을 세우는 것이 유리하다.",
+      "source": "gukjenews.com",
+      "publishedAt": "2026-12-01T01:58:00.000Z",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3768486",
+      "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3768486",
       "keyword": "휘발유"
     }
   ]
