@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-06T23:58:10.536Z",
+    "updatedAt": "2026-12-07T18:31:56.008Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -88,26 +88,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "9e99065665f8515d",
-      "title": "물가는 잡았지만... 9개월째 이어진 '석유 최고가격제' 언제까지 끌고 ...",
-      "summary": "27일 정부와 업계에 따르면 현재 정유사의 주유소·대리점 공급 최고가격은 리터당 휘발유 1,784원, 경유 1... 유류세 인하에 따른 세수 감소분 3조3,658억원까지 합치면 유가 대응 재정은 약 9조원에 이른다. 정부는 다음 주...",
-      "source": "lawtv.kr",
-      "publishedAt": "2026-11-27T01:08:00.000Z",
-      "link": "https://www.lawtv.kr/news/articleView.html?idxno=61540",
-      "originallink": "https://www.lawtv.kr/news/articleView.html?idxno=61540",
-      "keyword": "휘발유"
-    },
-    {
-      "id": "a3bdf079b0783f70",
-      "title": "기름값 하락 본격화?…대한항공·롯데케미칼·S-Oil 주목받는 이유는?",
-      "summary": "시장에서는 최고가격제 종료 여부와 함께 국제 유가의 추가 하락 폭, 정부의 유류세 조정 방향에 주목하고 있다. 제도 정상화가 현실화하면 주유소 판매가격의 시장 연동성이 높아질 수 있지만 국제 유가가 다시 급등할...",
-      "source": "pinpointnews.co.kr",
-      "publishedAt": "2026-11-28T22:30:00.000Z",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509211",
-      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509211",
-      "keyword": "유류세"
-    },
-    {
       "id": "a20332e17ac5c278",
       "title": "\"최고가격제, 오히려 유가 상승 유발…출구전략 필요\"",
       "summary": "전국 주유소 휘발유 평균 가격은 최고가격제가 없을 경우 현재보다 30∼100원가량 낮아질 수 있는 것으로... 향후 국제 석유제품 가격이 다시 상승할 수 있다는 우려와 관련해, 유류세를 탄력적으로 조정하면 물가...",
@@ -165,6 +145,26 @@
       "publishedAt": "2026-12-01T01:58:00.000Z",
       "link": "https://www.gukjenews.com/news/articleView.html?idxno=3768486",
       "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3768486",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "0967c1f0bcbd3095",
+      "title": "[데스크 칼럼] 원가·마진 다 챙겨줬는데 '기대이익'까지 혈세로… 정유...",
+      "summary": "여기에 주유소에 자사 제품만 받도록 강제해 온 '전량구매계약'과 가격을 일방적으로 뒤늦게 통보하는 '사후정산제' 등 고질적 유통 관행도 기름값 상승의 원인으로 지목돼 왔다. 시장질서를 교란했다는 의혹으로...",
+      "source": "nbntv.co.kr",
+      "publishedAt": "2026-12-01T21:30:00.000Z",
+      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028275",
+      "originallink": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028275",
+      "keyword": "유류세"
+    },
+    {
+      "id": "798dc8f568b95cef",
+      "title": "경남 신선식품 가격 내렸지만 서비스 비용은 '껑충'",
+      "summary": "동남지방데이터청이 2일 발표한 '2026년 11월 경상남도 소비자물가동향'을 보면 지난달 경남... 특히 중동전쟁으로 인한 석유류 가격 상승세가 이어지면서 자동차용LPG(18.6%)와 경유(15.0%), 휘발유(8.9%) 가격이 큰...",
+      "source": "idomin.com",
+      "publishedAt": "2026-12-02T05:40:00.000Z",
+      "link": "https://www.idomin.com/news/articleView.html?idxno=2021145",
+      "originallink": "https://www.idomin.com/news/articleView.html?idxno=2021145",
       "keyword": "휘발유"
     }
   ]
