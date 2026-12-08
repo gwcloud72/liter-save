@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-07T18:31:56.008Z",
+    "updatedAt": "2026-12-08T17:43:48.497Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -88,26 +88,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "a20332e17ac5c278",
-      "title": "\"최고가격제, 오히려 유가 상승 유발…출구전략 필요\"",
-      "summary": "전국 주유소 휘발유 평균 가격은 최고가격제가 없을 경우 현재보다 30∼100원가량 낮아질 수 있는 것으로... 향후 국제 석유제품 가격이 다시 상승할 수 있다는 우려와 관련해, 유류세를 탄력적으로 조정하면 물가...",
-      "source": "yonhapnewstv.co.kr",
-      "publishedAt": "2026-11-29T01:24:00.000Z",
-      "link": "https://n.news.naver.com/mnews/article/422/0000930972?sid=101",
-      "originallink": "http://www.yonhapnewstv.co.kr/news/AKR20261129102352vqq",
-      "keyword": "휘발유"
-    },
-    {
-      "id": "0c882f37de25e97b",
-      "title": "휘발유값 100원 더 내릴 수 있는데…석유 최고가격제의 역설",
-      "summary": "한 주유소 모습 [사진=연합뉴스] 국내 기름값 안정을 위해 도입된 석유 최고가격제가 오히려 소비자... 최고가격제를 해제해야 한다는 목소리가 나온다. 향후 국제 석유제품 가격이 다시 오르더라도 유류세를...",
-      "source": "ajunews.com",
-      "publishedAt": "2026-11-29T05:02:00.000Z",
-      "link": "https://www.ajunews.com/view/20261129135706649",
-      "originallink": "https://www.ajunews.com/view/20261129135706649",
-      "keyword": "휘발유"
-    },
-    {
       "id": "c0acf00373066c42",
       "title": "“최고가격제 없으면 휘발유 리터당 100원 더 쌌다…출구 전략 마련해야...",
       "summary": "정부가 기름값을 잡겠다며 내놓은 석유 최고가격제가 오히려 소비자 부담을 가중시키고 있다는 지적이... 전국 주유소 휘발유 평균 가격은 최고가격제가 없을 경우 현재보다 30∼100원가량 낮아질 수 있는 것으로...",
@@ -158,13 +138,33 @@
       "keyword": "유류세"
     },
     {
-      "id": "798dc8f568b95cef",
-      "title": "경남 신선식품 가격 내렸지만 서비스 비용은 '껑충'",
-      "summary": "동남지방데이터청이 2일 발표한 '2026년 11월 경상남도 소비자물가동향'을 보면 지난달 경남... 특히 중동전쟁으로 인한 석유류 가격 상승세가 이어지면서 자동차용LPG(18.6%)와 경유(15.0%), 휘발유(8.9%) 가격이 큰...",
-      "source": "idomin.com",
-      "publishedAt": "2026-12-02T05:40:00.000Z",
-      "link": "https://www.idomin.com/news/articleView.html?idxno=2021145",
-      "originallink": "https://www.idomin.com/news/articleView.html?idxno=2021145",
+      "id": "ac7faab5b86a6870",
+      "title": "11월 소비자물가 2.7% 상승···근원물가는 여전히 고공행진",
+      "summary": "2일 국가데이터처의 '11월 소비자물가 동향'에 따르면 지난달 소비자물가지수는 120.40(2020년=100)으로 전년... 세부 품목으로는 경유(13.7%), 휘발유(7.9%), 휴대전화기(10.8%), 컴퓨터(25.1%), 빵(6.1%), 자동차용LPG(18.1%) 등이...",
+      "source": "todaykorea.co.kr",
+      "publishedAt": "2026-12-02T07:00:00.000Z",
+      "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409600",
+      "originallink": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409600",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "286a519ae6ea789a",
+      "title": "제주 물가 2%대 지속 유류비·항공료 부담",
+      "summary": "▲ 2026년 11월 제주도 소바자물가 동향제주지역 소비자물가 상승률이 두 달 연속 2.6%를 기록했다.... 7%)와 취사용 액화석유가스(LPG·15.4%), 경유(10.7%), 휘발유(6.5%) 등 유류 및 연료 관련 가격 상승이 두드러졌다....",
+      "source": "jemin.com",
+      "publishedAt": "2026-12-02T07:52:00.000Z",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=849402",
+      "originallink": "https://www.jemin.com/news/articleView.html?idxno=849402",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "d7e1e6475844fffc",
+      "title": "[더나은미래 경제브리핑] ‘투자의 귀재’ 워런 버핏, 향년 96세로 별세...",
+      "summary": "휘발유는 7.9%, 경유는 13.7% 상승했다. 자동차용 액화석유가스(LPG)는 18.1% 올랐다. 석유류의 전체 물가 상승률 기여도는 0.44%p였다. 재정경제부에 따르면 국내 휘발유 평균 가격은 지난 9월 리터(ℓ)당 1858원, 10월...",
+      "source": "futurechosun.com",
+      "publishedAt": "2026-12-02T09:28:00.000Z",
+      "link": "https://futurechosun.com/?p=168517",
+      "originallink": "https://futurechosun.com/?p=168517",
       "keyword": "휘발유"
     }
   ]
