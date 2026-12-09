@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-09T03:17:46.451Z",
+    "updatedAt": "2026-12-09T20:01:06.481Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -88,16 +88,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "c0acf00373066c42",
-      "title": "“최고가격제 없으면 휘발유 리터당 100원 더 쌌다…출구 전략 마련해야...",
-      "summary": "정부가 기름값을 잡겠다며 내놓은 석유 최고가격제가 오히려 소비자 부담을 가중시키고 있다는 지적이... 전국 주유소 휘발유 평균 가격은 최고가격제가 없을 경우 현재보다 30∼100원가량 낮아질 수 있는 것으로...",
-      "source": "dt.co.kr",
-      "publishedAt": "2026-11-29T06:02:00.000Z",
-      "link": "https://n.news.naver.com/mnews/article/029/0003061721?sid=101",
-      "originallink": "https://www.dt.co.kr/article/12097815?ref=naver",
-      "keyword": "휘발유"
-    },
-    {
       "id": "ad32a146ad744695",
       "title": "충북 휘발유 값 '26주 연속' 완만한 내림세",
       "summary": "한국석유공사 유가정보시스템 오피넷(Opinet)에 따르면 29일 충북 휘발유 가격은 ℓ당 1천860.85원이다.... 78달러, 국제 경유가격은 139.09달러다. 국제 유가 변동은 통상 2~3주 가량 차이를 두고 국내 주유소 가격에...",
@@ -165,6 +155,16 @@
       "publishedAt": "2026-12-02T09:28:00.000Z",
       "link": "https://futurechosun.com/?p=168517",
       "originallink": "https://futurechosun.com/?p=168517",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "481199a3fa2a3296",
+      "title": "경남 소비자물가 3.1% 상승… 전국 두 번째",
+      "summary": "동남지방데이터청이 2일 발표한 ‘2026년 11월 경상남도 소비자물가동향’에 따르면 지난달 도내... 도내 석유류 가격은 12.2% 올라 전국 상승률(11.1%)보다 높았다. 경유(15.0%)와 휘발유(8.9%), 자동차용 LPG(18.6%)가...",
+      "source": "knnews.co.kr",
+      "publishedAt": "2026-12-02T10:04:00.000Z",
+      "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556495",
+      "originallink": "https://www.knnews.co.kr/news/articleView.php?idxno=1556495",
       "keyword": "휘발유"
     }
   ]
