@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-10T22:00:40.119Z",
+    "updatedAt": "2026-12-11T22:55:50.887Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -98,16 +98,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "3066905b8c883899",
-      "title": "국제 휘발유값 35% 떨어졌는데 대구는 고작 2원↓…최고가격제의 역설",
-      "summary": "국제 석유제품 가격이 큰 폭으로 떨어지고 있지만 대구지역 기름값은 좀처럼 내려가지 않고 있다. 국제... 주유소 판매가격도 비슷한 양상이다. 10월 넷째 주부터 11월 넷째 주까지 대구지역 고급휘발유 가격은 ℓ당 52....",
-      "source": "imaeil.com",
-      "publishedAt": "2026-11-30T05:56:00.000Z",
-      "link": "https://n.news.naver.com/mnews/article/088/0001043086?sid=101",
-      "originallink": "https://www.imaeil.com/page/view/2026113014163457390",
-      "keyword": "휘발유"
-    },
-    {
       "id": "560460f91113975d",
       "title": "유류세 인하 내년 1월까지 두 달 연장… 휘발유 리터당 122원",
       "summary": "수송용 유류세 인하 조치가 내년 1월 31일까지 두 달간 추가 연장되면서 운전자들의 기름값 부담이 당분간... 유가정보 서비스 오피넷을 통해 인근 주유소 가격을 비교하며 합리적인 주유 계획을 세우는 것이 유리하다.",
@@ -165,6 +155,16 @@
       "publishedAt": "2026-12-02T10:04:00.000Z",
       "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556495",
       "originallink": "https://www.knnews.co.kr/news/articleView.php?idxno=1556495",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "b9f2f459a1b01d0f",
+      "title": "김장 부담 덜었더니 기름값·관리비가 ‘껑충’…경기 물가 2.7%↑",
+      "summary": "2일 경인지방데이터청이 발표한 ‘2026년 11월 경기도 소비자물가동향’에 따르면 지난달 도내... 자동차용LPG가 18.6% 오른 데 이어 경유와 휘발유 가격도 각각 13.5%, 7.6% 올랐다. 각종 서비스 이용에 드는 비용도...",
+      "source": "kyeonggi.com",
+      "publishedAt": "2026-12-02T11:21:00.000Z",
+      "link": "https://n.news.naver.com/mnews/article/666/0000134878?sid=101",
+      "originallink": "https://www.kyeonggi.com/article/20261202580545",
       "keyword": "휘발유"
     }
   ]
