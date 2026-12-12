@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-11T22:55:50.887Z",
+    "updatedAt": "2026-12-12T21:37:32.420Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -98,16 +98,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "560460f91113975d",
-      "title": "유류세 인하 내년 1월까지 두 달 연장… 휘발유 리터당 122원",
-      "summary": "수송용 유류세 인하 조치가 내년 1월 31일까지 두 달간 추가 연장되면서 운전자들의 기름값 부담이 당분간... 유가정보 서비스 오피넷을 통해 인근 주유소 가격을 비교하며 합리적인 주유 계획을 세우는 것이 유리하다.",
-      "source": "gukjenews.com",
-      "publishedAt": "2026-12-01T01:58:00.000Z",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3768486",
-      "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3768486",
-      "keyword": "휘발유"
-    },
-    {
       "id": "0967c1f0bcbd3095",
       "title": "[데스크 칼럼] 원가·마진 다 챙겨줬는데 '기대이익'까지 혈세로… 정유...",
       "summary": "여기에 주유소에 자사 제품만 받도록 강제해 온 '전량구매계약'과 가격을 일방적으로 뒤늦게 통보하는 '사후정산제' 등 고질적 유통 관행도 기름값 상승의 원인으로 지목돼 왔다. 시장질서를 교란했다는 의혹으로...",
@@ -165,6 +155,16 @@
       "publishedAt": "2026-12-02T11:21:00.000Z",
       "link": "https://n.news.naver.com/mnews/article/666/0000134878?sid=101",
       "originallink": "https://www.kyeonggi.com/article/20261202580545",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "99ef207e4e984d1f",
+      "title": "도 소비자물가지수 상승 둔화...장바구니 물가는 부담",
+      "summary": "2일 경인지방데이터청이 발표한 '11월 경기도 소비자물가동향'에 따르면 지난달 소비자물가지수는 1년... 3%) 가격이 뛰었다. 공업제품에서는 컴퓨터(25.1%), 자동차용 LPG(18.6%), 경유(13.5%), 휴대전화기(10.8%), 휘발유(7.6...",
+      "source": "joongboo.com",
+      "publishedAt": "2026-12-02T11:50:00.000Z",
+      "link": "https://www.joongboo.com/news/articleView.html?idxno=363744316",
+      "originallink": "https://www.joongboo.com/news/articleView.html?idxno=363744316",
       "keyword": "휘발유"
     }
   ]
