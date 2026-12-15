@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-13T20:57:57.549Z",
+    "updatedAt": "2026-12-15T00:38:30.295Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -108,16 +108,6 @@
       "keyword": "유류세"
     },
     {
-      "id": "ac7faab5b86a6870",
-      "title": "11월 소비자물가 2.7% 상승···근원물가는 여전히 고공행진",
-      "summary": "2일 국가데이터처의 '11월 소비자물가 동향'에 따르면 지난달 소비자물가지수는 120.40(2020년=100)으로 전년... 세부 품목으로는 경유(13.7%), 휘발유(7.9%), 휴대전화기(10.8%), 컴퓨터(25.1%), 빵(6.1%), 자동차용LPG(18.1%) 등이...",
-      "source": "todaykorea.co.kr",
-      "publishedAt": "2026-12-02T07:00:00.000Z",
-      "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409600",
-      "originallink": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409600",
-      "keyword": "휘발유"
-    },
-    {
       "id": "286a519ae6ea789a",
       "title": "제주 물가 2%대 지속 유류비·항공료 부담",
       "summary": "▲ 2026년 11월 제주도 소바자물가 동향제주지역 소비자물가 상승률이 두 달 연속 2.6%를 기록했다.... 7%)와 취사용 액화석유가스(LPG·15.4%), 경유(10.7%), 휘발유(6.5%) 등 유류 및 연료 관련 가격 상승이 두드러졌다....",
@@ -165,6 +155,16 @@
       "publishedAt": "2026-12-02T11:50:00.000Z",
       "link": "https://www.joongboo.com/news/articleView.html?idxno=363744316",
       "originallink": "https://www.joongboo.com/news/articleView.html?idxno=363744316",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "f91ed27147e17bfb",
+      "title": "11월 경남 소비자물가​​​​​​​ 3.1%상승…상승률 전국 2번째",
+      "summary": "동남지방데이터청이 2일 발표한 '2026년 11월 경상남도 소비자물가동향'에 따르면 11월 도내... 경유 15.0%, 휘발유 8.9% 등 석유류가 12.2% 뛰었고 자동차용 LPG는 18.6% 올랐다. 내구재는 5.0%, 가공식품은 3.4...",
+      "source": "gnnews.co.kr",
+      "publishedAt": "2026-12-02T12:08:00.000Z",
+      "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=650816",
+      "originallink": "https://www.gnnews.co.kr/news/articleView.html?idxno=650816",
       "keyword": "휘발유"
     }
   ]
