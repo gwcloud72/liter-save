@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-15T00:38:30.295Z",
+    "updatedAt": "2026-12-16T01:58:05.661Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -98,16 +98,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "0967c1f0bcbd3095",
-      "title": "[데스크 칼럼] 원가·마진 다 챙겨줬는데 '기대이익'까지 혈세로… 정유...",
-      "summary": "여기에 주유소에 자사 제품만 받도록 강제해 온 '전량구매계약'과 가격을 일방적으로 뒤늦게 통보하는 '사후정산제' 등 고질적 유통 관행도 기름값 상승의 원인으로 지목돼 왔다. 시장질서를 교란했다는 의혹으로...",
-      "source": "nbntv.co.kr",
-      "publishedAt": "2026-12-01T21:30:00.000Z",
-      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028275",
-      "originallink": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028275",
-      "keyword": "유류세"
-    },
-    {
       "id": "286a519ae6ea789a",
       "title": "제주 물가 2%대 지속 유류비·항공료 부담",
       "summary": "▲ 2026년 11월 제주도 소바자물가 동향제주지역 소비자물가 상승률이 두 달 연속 2.6%를 기록했다.... 7%)와 취사용 액화석유가스(LPG·15.4%), 경유(10.7%), 휘발유(6.5%) 등 유류 및 연료 관련 가격 상승이 두드러졌다....",
@@ -165,6 +155,16 @@
       "publishedAt": "2026-12-02T12:08:00.000Z",
       "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=650816",
       "originallink": "https://www.gnnews.co.kr/news/articleView.html?idxno=650816",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "011cd1cd492a9ddf",
+      "title": "기름값 상승에 울산물가 두달째 3%대",
+      "summary": "2일 동남지방데이터청이 발표한 '2026년 11월 울산 소비자물가동향'에 따르면, 지난달 울산의... 세부 품목별로 경유가 13.9% 올랐고, 휘발유(8.5%)와 자동차용LPG(2.9%) 가격도 줄상승했다. 서비스 물가 역시 1년 전보다...",
+      "source": "ksilbo.co.kr",
+      "publishedAt": "2026-12-02T15:04:00.000Z",
+      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074221",
+      "originallink": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074221",
       "keyword": "휘발유"
     }
   ]

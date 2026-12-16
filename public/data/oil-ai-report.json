@@ -1,62 +1,56 @@
 {
   "mode": "generated",
-  "provider": "gemini-3.5-flash+local-rules",
-  "model": "gemini-3.5-flash",
-  "generatedAt": "2026-12-15T00:38:27.760Z",
+  "provider": "rule-based",
+  "model": null,
+  "generatedAt": "2026-12-16T01:58:02.902Z",
   "report": {
-    "headline": "전국 평균 기준 휘발유 1,764원, 경유 1,759원 수준으로 집계됐습니다.",
-    "daily": "전일 대비 휘발유 -10원, 경유 -8원으로 하락 흐름입니다.",
-    "weekly": "최근 7일 기준 휘발유 -32원, 경유 -25원으로 하락 흐름입니다.",
-    "monthly": "최근 30일 기준 휘발유 -35원, 경유 -25원으로 하락 흐름입니다.",
-    "consumerTip": "주유 시 주변 주유소 가격을 비교해 확인할 수 있습니다.",
+    "headline": "전국 평균 기준 휘발유 1,760원, 경유 1,755원 수준으로 집계됐습니다.",
+    "daily": "전일 대비 휘발유 -4원, 경유 -4원으로 하락 흐름입니다.",
+    "weekly": "최근 7일 기준 휘발유 -35원, 경유 -29원으로 하락 흐름입니다.",
+    "monthly": "최근 30일 기준 휘발유 -38원, 경유 -30원으로 하락 흐름입니다.",
+    "consumerTip": "완만한 하락 흐름이라면 급하지 않은 주유는 시점을 조금 더 지켜볼 수 있습니다.",
     "note": "공개 유가 데이터를 바탕으로 생성한 참고용 리포트입니다."
   },
   "summary": {
     "ready": true,
-    "seriesCount": 162,
+    "seriesCount": 161,
     "stationTotal": 1007,
     "datasetCount": 51,
-    "generatedAt": "2026-12-15T00:38:12.144Z",
+    "generatedAt": "2026-12-16T01:57:30.260Z",
     "latest": {
-      "gasolineAverage": 1764,
-      "gasolineLowest": 1696,
-      "dieselAverage": 1759,
-      "dieselLowest": 1723
+      "gasolineAverage": 1760,
+      "gasolineLowest": 1695,
+      "dieselAverage": 1755,
+      "dieselLowest": 1713
     },
     "changes": {
       "day": {
-        "gasoline": -10,
-        "diesel": -8
+        "gasoline": -4,
+        "diesel": -4
       },
       "week": {
-        "gasoline": -32,
-        "diesel": -25
+        "gasoline": -35,
+        "diesel": -29
       },
       "month": {
-        "gasoline": -35,
-        "diesel": -25
+        "gasoline": -38,
+        "diesel": -30
       }
     }
   },
   "generation": {
     "requestedModel": "gemini-3.5-flash",
-    "model": "gemini-3.5-flash",
-    "modelVersion": "gemini-3.6-flash",
-    "finishReason": "STOP",
-    "responseId": "_4sga52cG4m40PEPveTeoAI",
-    "usage": {
-      "promptTokenCount": 526,
-      "candidatesTokenCount": 157,
-      "thoughtsTokenCount": 0,
-      "totalTokenCount": 683,
-      "cachedContentTokenCount": 0
-    },
-    "attempts": 2,
-    "latencyMs": 14478,
-    "reason": "generated",
-    "error": null,
+    "model": null,
+    "modelVersion": null,
+    "finishReason": null,
+    "responseId": null,
+    "usage": null,
+    "attempts": 3,
+    "latencyMs": null,
+    "reason": "fallback:REQUEST_FAILED",
+    "error": "Gemini request timeout",
     "apiStatus": null,
-    "httpStatus": 200,
-    "liveApiCalled": true
+    "httpStatus": null,
+    "liveApiCalled": false
   }
 }
