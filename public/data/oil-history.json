@@ -1,604 +1,9 @@
 {
   "mode": "history",
-  "generatedAt": "2026-12-16T16:44:53.483Z",
+  "generatedAt": "2026-12-16T23:47:53.700Z",
   "retentionDays": 90,
   "notice": "오전 6시와 오후 6시에 수집된 가격 데이터를 누적해 표시합니다.",
   "snapshots": [
-    {
-      "capturedAt": "2026-09-17T20:59:50.483Z",
-      "dataAsOf": "2026-09-17T20:57:39.390Z",
-      "cachedDatasetCount": 0,
-      "metrics": [
-        {
-          "regionCode": "ALL",
-          "regionName": "전국",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1755,
-          "averagePrice": 1800,
-          "stationCount": 340
-        },
-        {
-          "regionCode": "ALL",
-          "regionName": "전국",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1732,
-          "averagePrice": 1784,
-          "stationCount": 340
-        },
-        {
-          "regionCode": "ALL",
-          "regionName": "전국",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 949,
-          "averagePrice": 1048,
-          "stationCount": 327
-        },
-        {
-          "regionCode": "ALL",
-          "regionName": "전국",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1755,
-          "averagePrice": 1772,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:39.390Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "ALL",
-          "regionName": "전국",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1732,
-          "averagePrice": 1750,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:39.905Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "ALL",
-          "regionName": "전국",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 949,
-          "averagePrice": 972,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:40.449Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "01",
-          "regionName": "서울",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1799,
-          "averagePrice": 1819,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:41.273Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "01",
-          "regionName": "서울",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1787,
-          "averagePrice": 1799,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:42.045Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "01",
-          "regionName": "서울",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 1076,
-          "averagePrice": 1145,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:42.846Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "02",
-          "regionName": "경기",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1783,
-          "averagePrice": 1789,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:43.678Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "02",
-          "regionName": "경기",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1774,
-          "averagePrice": 1774,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:44.455Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "02",
-          "regionName": "경기",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 979,
-          "averagePrice": 1002,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:45.241Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "03",
-          "regionName": "강원",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1785,
-          "averagePrice": 1810,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:46.066Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "03",
-          "regionName": "강원",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1785,
-          "averagePrice": 1800,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:46.855Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "03",
-          "regionName": "강원",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 1018,
-          "averagePrice": 1053,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:47.690Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "04",
-          "regionName": "충북",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1802,
-          "averagePrice": 1810,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:48.443Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "04",
-          "regionName": "충북",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1744,
-          "averagePrice": 1785,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:49.251Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "04",
-          "regionName": "충북",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 969,
-          "averagePrice": 1014,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:50.024Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "05",
-          "regionName": "충남",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1787,
-          "averagePrice": 1793,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:50.903Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "05",
-          "regionName": "충남",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1778,
-          "averagePrice": 1786,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:57:51.655Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "05",
-          "regionName": "충남",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 973,
-          "averagePrice": 1039,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:38.536Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "06",
-          "regionName": "전북",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1785,
-          "averagePrice": 1793,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:39.705Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "06",
-          "regionName": "전북",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1774,
-          "averagePrice": 1781,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:39.951Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "06",
-          "regionName": "전북",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 992,
-          "averagePrice": 997,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:40.783Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "08",
-          "regionName": "경북",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1755,
-          "averagePrice": 1778,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:41.555Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "08",
-          "regionName": "경북",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1732,
-          "averagePrice": 1757,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:42.355Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "08",
-          "regionName": "경북",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 999,
-          "averagePrice": 1023,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:43.168Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "09",
-          "regionName": "경남",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1765,
-          "averagePrice": 1784,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:43.959Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "09",
-          "regionName": "경남",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1744,
-          "averagePrice": 1767,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:44.757Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "09",
-          "regionName": "경남",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 998,
-          "averagePrice": 1014,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:45.548Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "10",
-          "regionName": "부산",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1780,
-          "averagePrice": 1793,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:46.400Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "10",
-          "regionName": "부산",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1769,
-          "averagePrice": 1784,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:47.161Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "10",
-          "regionName": "부산",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 949,
-          "averagePrice": 1029,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:47.938Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "11",
-          "regionName": "제주",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1829,
-          "averagePrice": 1851,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:48.779Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "11",
-          "regionName": "제주",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1809,
-          "averagePrice": 1823,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:49.562Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "11",
-          "regionName": "제주",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 1079,
-          "averagePrice": 1127,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:50.348Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "14",
-          "regionName": "대구",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1779,
-          "averagePrice": 1786,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:51.156Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "14",
-          "regionName": "대구",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1757,
-          "averagePrice": 1763,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:58:51.950Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "14",
-          "regionName": "대구",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 1048,
-          "averagePrice": 1096,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:38.676Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "15",
-          "regionName": "인천",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1789,
-          "averagePrice": 1797,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:39.293Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "15",
-          "regionName": "인천",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1768,
-          "averagePrice": 1777,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:40.112Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "15",
-          "regionName": "인천",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 1034,
-          "averagePrice": 1052,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:40.844Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "17",
-          "regionName": "대전",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1804,
-          "averagePrice": 1806,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:41.655Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "17",
-          "regionName": "대전",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1787,
-          "averagePrice": 1793,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:42.448Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "17",
-          "regionName": "대전",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 981,
-          "averagePrice": 1026,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:43.255Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "18",
-          "regionName": "울산",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1788,
-          "averagePrice": 1797,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:44.048Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "18",
-          "regionName": "울산",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1773,
-          "averagePrice": 1783,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:44.860Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "18",
-          "regionName": "울산",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 1039,
-          "averagePrice": 1093,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:45.635Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "19",
-          "regionName": "세종",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1814,
-          "averagePrice": 1830,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:46.453Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "19",
-          "regionName": "세종",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1794,
-          "averagePrice": 1816,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:47.379Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "19",
-          "regionName": "세종",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 1054,
-          "averagePrice": 1101,
-          "stationCount": 7,
-          "capturedAt": "2026-09-17T20:59:48.035Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "20",
-          "regionName": "전남광주",
-          "fuelCode": "B027",
-          "fuelName": "휘발유",
-          "lowestPrice": 1797,
-          "averagePrice": 1798,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:48.880Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "20",
-          "regionName": "전남광주",
-          "fuelCode": "D047",
-          "fuelName": "경유",
-          "lowestPrice": 1784,
-          "averagePrice": 1787,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:49.663Z",
-          "collectionStatus": "live"
-        },
-        {
-          "regionCode": "20",
-          "regionName": "전남광주",
-          "fuelCode": "K015",
-          "fuelName": "LPG",
-          "lowestPrice": 1016,
-          "averagePrice": 1062,
-          "stationCount": 20,
-          "capturedAt": "2026-09-17T20:59:50.482Z",
-          "collectionStatus": "live"
-        }
-      ]
-    },
     {
       "capturedAt": "2026-09-18T10:38:33.697Z",
       "dataAsOf": "2026-09-18T10:36:22.355Z",
@@ -95205,8 +94610,8 @@
       ]
     },
     {
-      "capturedAt": "2026-12-16T16:44:53.483Z",
-      "dataAsOf": "2026-12-16T16:42:42.483Z",
+      "capturedAt": "2026-12-16T23:47:53.700Z",
+      "dataAsOf": "2026-12-16T23:45:42.241Z",
       "cachedDatasetCount": 0,
       "metrics": [
         {
@@ -95215,7 +94620,7 @@
           "fuelCode": "B027",
           "fuelName": "휘발유",
           "lowestPrice": 1684,
-          "averagePrice": 1758,
+          "averagePrice": 1757,
           "stationCount": 340
         },
         {
@@ -95224,7 +94629,7 @@
           "fuelCode": "D047",
           "fuelName": "경유",
           "lowestPrice": 1520,
-          "averagePrice": 1751,
+          "averagePrice": 1750,
           "stationCount": 340
         },
         {
@@ -95242,9 +94647,9 @@
           "fuelCode": "B027",
           "fuelName": "휘발유",
           "lowestPrice": 1684,
-          "averagePrice": 1720,
+          "averagePrice": 1719,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:42.483Z",
+          "capturedAt": "2026-12-16T23:45:42.241Z",
           "collectionStatus": "live"
         },
         {
@@ -95255,7 +94660,7 @@
           "lowestPrice": 1520,
           "averagePrice": 1713,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:42.958Z",
+          "capturedAt": "2026-12-16T23:45:43.013Z",
           "collectionStatus": "live"
         },
         {
@@ -95266,7 +94671,7 @@
           "lowestPrice": 1031,
           "averagePrice": 1054,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:43.507Z",
+          "capturedAt": "2026-12-16T23:45:43.740Z",
           "collectionStatus": "live"
         },
         {
@@ -95275,9 +94680,9 @@
           "fuelCode": "B027",
           "fuelName": "휘발유",
           "lowestPrice": 1759,
-          "averagePrice": 1769,
+          "averagePrice": 1770,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:44.330Z",
+          "capturedAt": "2026-12-16T23:45:44.710Z",
           "collectionStatus": "live"
         },
         {
@@ -95286,9 +94691,9 @@
           "fuelCode": "D047",
           "fuelName": "경유",
           "lowestPrice": 1749,
-          "averagePrice": 1764,
+          "averagePrice": 1766,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:45.110Z",
+          "capturedAt": "2026-12-16T23:45:45.331Z",
           "collectionStatus": "live"
         },
         {
@@ -95299,7 +94704,7 @@
           "lowestPrice": 1158,
           "averagePrice": 1227,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:45.900Z",
+          "capturedAt": "2026-12-16T23:45:45.958Z",
           "collectionStatus": "live"
         },
         {
@@ -95310,7 +94715,7 @@
           "lowestPrice": 1743,
           "averagePrice": 1746,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:46.724Z",
+          "capturedAt": "2026-12-16T23:45:46.777Z",
           "collectionStatus": "live"
         },
         {
@@ -95321,7 +94726,7 @@
           "lowestPrice": 1728,
           "averagePrice": 1733,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:47.524Z",
+          "capturedAt": "2026-12-16T23:45:47.590Z",
           "collectionStatus": "live"
         },
         {
@@ -95332,7 +94737,7 @@
           "lowestPrice": 1065,
           "averagePrice": 1086,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:48.292Z",
+          "capturedAt": "2026-12-16T23:45:48.348Z",
           "collectionStatus": "live"
         },
         {
@@ -95341,9 +94746,9 @@
           "fuelCode": "B027",
           "fuelName": "휘발유",
           "lowestPrice": 1741,
-          "averagePrice": 1758,
+          "averagePrice": 1757,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:49.190Z",
+          "capturedAt": "2026-12-16T23:45:49.158Z",
           "collectionStatus": "live"
         },
         {
@@ -95352,9 +94757,9 @@
           "fuelCode": "D047",
           "fuelName": "경유",
           "lowestPrice": 1736,
-          "averagePrice": 1758,
+          "averagePrice": 1756,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:49.910Z",
+          "capturedAt": "2026-12-16T23:45:50.000Z",
           "collectionStatus": "live"
         },
         {
@@ -95365,7 +94770,7 @@
           "lowestPrice": 1103,
           "averagePrice": 1134,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:50.706Z",
+          "capturedAt": "2026-12-16T23:45:50.746Z",
           "collectionStatus": "live"
         },
         {
@@ -95374,9 +94779,9 @@
           "fuelCode": "B027",
           "fuelName": "휘발유",
           "lowestPrice": 1684,
-          "averagePrice": 1753,
+          "averagePrice": 1752,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:51.511Z",
+          "capturedAt": "2026-12-16T23:45:51.558Z",
           "collectionStatus": "live"
         },
         {
@@ -95385,9 +94790,9 @@
           "fuelCode": "D047",
           "fuelName": "경유",
           "lowestPrice": 1729,
-          "averagePrice": 1753,
+          "averagePrice": 1751,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:52.316Z",
+          "capturedAt": "2026-12-16T23:45:52.359Z",
           "collectionStatus": "live"
         },
         {
@@ -95398,7 +94803,7 @@
           "lowestPrice": 1051,
           "averagePrice": 1088,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:53.095Z",
+          "capturedAt": "2026-12-16T23:45:53.141Z",
           "collectionStatus": "live"
         },
         {
@@ -95409,7 +94814,7 @@
           "lowestPrice": 1749,
           "averagePrice": 1763,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:53.920Z",
+          "capturedAt": "2026-12-16T23:45:53.973Z",
           "collectionStatus": "live"
         },
         {
@@ -95418,9 +94823,9 @@
           "fuelCode": "D047",
           "fuelName": "경유",
           "lowestPrice": 1520,
-          "averagePrice": 1739,
+          "averagePrice": 1741,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:42:54.713Z",
+          "capturedAt": "2026-12-16T23:45:54.761Z",
           "collectionStatus": "live"
         },
         {
@@ -95431,7 +94836,7 @@
           "lowestPrice": 1054,
           "averagePrice": 1121,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:41.721Z",
+          "capturedAt": "2026-12-16T23:46:42.097Z",
           "collectionStatus": "live"
         },
         {
@@ -95439,10 +94844,10 @@
           "regionName": "전북",
           "fuelCode": "B027",
           "fuelName": "휘발유",
-          "lowestPrice": 1719,
+          "lowestPrice": 1722,
           "averagePrice": 1748,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:42.695Z",
+          "capturedAt": "2026-12-16T23:46:42.874Z",
           "collectionStatus": "live"
         },
         {
@@ -95450,10 +94855,10 @@
           "regionName": "전북",
           "fuelCode": "D047",
           "fuelName": "경유",
-          "lowestPrice": 1709,
+          "lowestPrice": 1723,
           "averagePrice": 1740,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:42.918Z",
+          "capturedAt": "2026-12-16T23:46:43.141Z",
           "collectionStatus": "live"
         },
         {
@@ -95464,7 +94869,7 @@
           "lowestPrice": 1065,
           "averagePrice": 1077,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:43.702Z",
+          "capturedAt": "2026-12-16T23:46:43.918Z",
           "collectionStatus": "live"
         },
         {
@@ -95472,10 +94877,10 @@
           "regionName": "경북",
           "fuelCode": "B027",
           "fuelName": "휘발유",
-          "lowestPrice": 1696,
-          "averagePrice": 1739,
+          "lowestPrice": 1686,
+          "averagePrice": 1738,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:44.524Z",
+          "capturedAt": "2026-12-16T23:46:44.752Z",
           "collectionStatus": "live"
         },
         {
@@ -95483,10 +94888,10 @@
           "regionName": "경북",
           "fuelCode": "D047",
           "fuelName": "경유",
-          "lowestPrice": 1723,
-          "averagePrice": 1739,
+          "lowestPrice": 1710,
+          "averagePrice": 1736,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:45.323Z",
+          "capturedAt": "2026-12-16T23:46:45.669Z",
           "collectionStatus": "live"
         },
         {
@@ -95497,7 +94902,7 @@
           "lowestPrice": 1096,
           "averagePrice": 1102,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:46.103Z",
+          "capturedAt": "2026-12-16T23:46:46.324Z",
           "collectionStatus": "live"
         },
         {
@@ -95506,9 +94911,9 @@
           "fuelCode": "B027",
           "fuelName": "휘발유",
           "lowestPrice": 1743,
-          "averagePrice": 1747,
+          "averagePrice": 1746,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:47.000Z",
+          "capturedAt": "2026-12-16T23:46:47.207Z",
           "collectionStatus": "live"
         },
         {
@@ -95519,7 +94924,7 @@
           "lowestPrice": 1732,
           "averagePrice": 1741,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:47.732Z",
+          "capturedAt": "2026-12-16T23:46:48.023Z",
           "collectionStatus": "live"
         },
         {
@@ -95530,7 +94935,7 @@
           "lowestPrice": 1080,
           "averagePrice": 1096,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:48.516Z",
+          "capturedAt": "2026-12-16T23:46:48.733Z",
           "collectionStatus": "live"
         },
         {
@@ -95539,9 +94944,9 @@
           "fuelCode": "B027",
           "fuelName": "휘발유",
           "lowestPrice": 1749,
-          "averagePrice": 1761,
+          "averagePrice": 1757,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:49.401Z",
+          "capturedAt": "2026-12-16T23:46:49.549Z",
           "collectionStatus": "live"
         },
         {
@@ -95549,10 +94954,10 @@
           "regionName": "부산",
           "fuelCode": "D047",
           "fuelName": "경유",
-          "lowestPrice": 1745,
-          "averagePrice": 1752,
+          "lowestPrice": 1744,
+          "averagePrice": 1748,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:50.121Z",
+          "capturedAt": "2026-12-16T23:46:50.350Z",
           "collectionStatus": "live"
         },
         {
@@ -95563,7 +94968,7 @@
           "lowestPrice": 1031,
           "averagePrice": 1108,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:50.899Z",
+          "capturedAt": "2026-12-16T23:46:51.139Z",
           "collectionStatus": "live"
         },
         {
@@ -95574,7 +94979,7 @@
           "lowestPrice": 1789,
           "averagePrice": 1828,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:51.718Z",
+          "capturedAt": "2026-12-16T23:46:51.940Z",
           "collectionStatus": "live"
         },
         {
@@ -95585,7 +94990,7 @@
           "lowestPrice": 1789,
           "averagePrice": 1813,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:52.515Z",
+          "capturedAt": "2026-12-16T23:46:52.744Z",
           "collectionStatus": "live"
         },
         {
@@ -95594,9 +94999,9 @@
           "fuelCode": "K015",
           "fuelName": "LPG",
           "lowestPrice": 1161,
-          "averagePrice": 1209,
+          "averagePrice": 1208,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:53.300Z",
+          "capturedAt": "2026-12-16T23:46:53.530Z",
           "collectionStatus": "live"
         },
         {
@@ -95607,7 +95012,7 @@
           "lowestPrice": 1717,
           "averagePrice": 1738,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:54.243Z",
+          "capturedAt": "2026-12-16T23:46:54.341Z",
           "collectionStatus": "live"
         },
         {
@@ -95618,7 +95023,7 @@
           "lowestPrice": 1713,
           "averagePrice": 1734,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:43:55.013Z",
+          "capturedAt": "2026-12-16T23:46:55.146Z",
           "collectionStatus": "live"
         },
         {
@@ -95629,7 +95034,7 @@
           "lowestPrice": 1130,
           "averagePrice": 1177,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:41.911Z",
+          "capturedAt": "2026-12-16T23:47:42.115Z",
           "collectionStatus": "live"
         },
         {
@@ -95638,9 +95043,9 @@
           "fuelCode": "B027",
           "fuelName": "휘발유",
           "lowestPrice": 1749,
-          "averagePrice": 1756,
+          "averagePrice": 1754,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:42.862Z",
+          "capturedAt": "2026-12-16T23:47:43.056Z",
           "collectionStatus": "live"
         },
         {
@@ -95649,9 +95054,9 @@
           "fuelCode": "D047",
           "fuelName": "경유",
           "lowestPrice": 1753,
-          "averagePrice": 1759,
+          "averagePrice": 1757,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:43.081Z",
+          "capturedAt": "2026-12-16T23:47:43.306Z",
           "collectionStatus": "live"
         },
         {
@@ -95662,7 +95067,7 @@
           "lowestPrice": 1116,
           "averagePrice": 1133,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:43.865Z",
+          "capturedAt": "2026-12-16T23:47:44.086Z",
           "collectionStatus": "live"
         },
         {
@@ -95673,7 +95078,7 @@
           "lowestPrice": 1745,
           "averagePrice": 1772,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:44.681Z",
+          "capturedAt": "2026-12-16T23:47:44.918Z",
           "collectionStatus": "live"
         },
         {
@@ -95684,7 +95089,7 @@
           "lowestPrice": 1759,
           "averagePrice": 1770,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:45.569Z",
+          "capturedAt": "2026-12-16T23:47:45.716Z",
           "collectionStatus": "live"
         },
         {
@@ -95695,7 +95100,7 @@
           "lowestPrice": 1063,
           "averagePrice": 1104,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:46.269Z",
+          "capturedAt": "2026-12-16T23:47:46.498Z",
           "collectionStatus": "live"
         },
         {
@@ -95704,9 +95109,9 @@
           "fuelCode": "B027",
           "fuelName": "휘발유",
           "lowestPrice": 1737,
-          "averagePrice": 1755,
+          "averagePrice": 1754,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:47.241Z",
+          "capturedAt": "2026-12-16T23:47:47.324Z",
           "collectionStatus": "live"
         },
         {
@@ -95717,7 +95122,7 @@
           "lowestPrice": 1733,
           "averagePrice": 1749,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:47.882Z",
+          "capturedAt": "2026-12-16T23:47:48.105Z",
           "collectionStatus": "live"
         },
         {
@@ -95728,7 +95133,7 @@
           "lowestPrice": 1121,
           "averagePrice": 1174,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:48.672Z",
+          "capturedAt": "2026-12-16T23:47:48.913Z",
           "collectionStatus": "live"
         },
         {
@@ -95739,7 +95144,7 @@
           "lowestPrice": 1769,
           "averagePrice": 1783,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:49.494Z",
+          "capturedAt": "2026-12-16T23:47:49.709Z",
           "collectionStatus": "live"
         },
         {
@@ -95750,7 +95155,7 @@
           "lowestPrice": 1769,
           "averagePrice": 1778,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:50.277Z",
+          "capturedAt": "2026-12-16T23:47:50.519Z",
           "collectionStatus": "live"
         },
         {
@@ -95761,7 +95166,7 @@
           "lowestPrice": 1136,
           "averagePrice": 1183,
           "stationCount": 7,
-          "capturedAt": "2026-12-16T16:44:51.067Z",
+          "capturedAt": "2026-12-16T23:47:51.292Z",
           "collectionStatus": "live"
         },
         {
@@ -95772,7 +95177,7 @@
           "lowestPrice": 1728,
           "averagePrice": 1743,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:51.900Z",
+          "capturedAt": "2026-12-16T23:47:52.124Z",
           "collectionStatus": "live"
         },
         {
@@ -95783,7 +95188,7 @@
           "lowestPrice": 1719,
           "averagePrice": 1729,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:52.694Z",
+          "capturedAt": "2026-12-16T23:47:52.916Z",
           "collectionStatus": "live"
         },
         {
@@ -95794,7 +95199,7 @@
           "lowestPrice": 1098,
           "averagePrice": 1144,
           "stationCount": 20,
-          "capturedAt": "2026-12-16T16:44:53.483Z",
+          "capturedAt": "2026-12-16T23:47:53.700Z",
           "collectionStatus": "live"
         }
       ]
