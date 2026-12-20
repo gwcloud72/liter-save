@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-19T20:56:14.014Z",
+    "updatedAt": "2026-12-20T11:42:36.047Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -98,16 +98,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "286a519ae6ea789a",
-      "title": "제주 물가 2%대 지속 유류비·항공료 부담",
-      "summary": "▲ 2026년 11월 제주도 소바자물가 동향제주지역 소비자물가 상승률이 두 달 연속 2.6%를 기록했다.... 7%)와 취사용 액화석유가스(LPG·15.4%), 경유(10.7%), 휘발유(6.5%) 등 유류 및 연료 관련 가격 상승이 두드러졌다....",
-      "source": "jemin.com",
-      "publishedAt": "2026-12-02T07:52:00.000Z",
-      "link": "https://www.jemin.com/news/articleView.html?idxno=849402",
-      "originallink": "https://www.jemin.com/news/articleView.html?idxno=849402",
-      "keyword": "휘발유"
-    },
-    {
       "id": "d7e1e6475844fffc",
       "title": "[더나은미래 경제브리핑] ‘투자의 귀재’ 워런 버핏, 향년 96세로 별세...",
       "summary": "휘발유는 7.9%, 경유는 13.7% 상승했다. 자동차용 액화석유가스(LPG)는 18.1% 올랐다. 석유류의 전체 물가 상승률 기여도는 0.44%p였다. 재정경제부에 따르면 국내 휘발유 평균 가격은 지난 9월 리터(ℓ)당 1858원, 10월...",
@@ -165,6 +155,16 @@
       "publishedAt": "2026-12-02T15:04:00.000Z",
       "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074221",
       "originallink": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074221",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "502f001e70b46388",
+      "title": "[EE칼럼] 착한주유소와 착하디착한주유소의 등장, 근데 왜?",
+      "summary": "허은녕 서울대학교 에너지시스템공학부 교수/ 전 세계에너지경제학회(IAEE) 부회장 휘발유나 경유 가격을... 대표적인 것이 정유사와 독립된 형태의 주유소인 알뜰주유소의 도입과 오피넷(Opinet)을 통한 주유소 가격 공개...",
+      "source": "ekn.kr",
+      "publishedAt": "2026-12-06T02:42:00.000Z",
+      "link": "https://www.ekn.kr/web/view.php?key=20261206029011977",
+      "originallink": "https://www.ekn.kr/web/view.php?key=20261206029011977",
       "keyword": "휘발유"
     }
   ]
