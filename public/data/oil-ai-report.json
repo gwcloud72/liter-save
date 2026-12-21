@@ -2,39 +2,39 @@
   "mode": "generated",
   "provider": "rule-based",
   "model": null,
-  "generatedAt": "2026-12-20T21:08:59.410Z",
+  "generatedAt": "2026-12-21T14:19:32.688Z",
   "report": {
-    "headline": "전국 평균 기준 휘발유 1,755원, 경유 1,747원 수준으로 집계됐습니다.",
-    "daily": "전일 대비 휘발유 0원, 경유 -1원으로 하락 흐름입니다.",
-    "weekly": "최근 7일 기준 휘발유 -19원, 경유 -20원으로 하락 흐름입니다.",
-    "monthly": "최근 30일 기준 휘발유 -43원, 경유 -38원으로 하락 흐름입니다.",
+    "headline": "전국 평균 기준 휘발유 1,754원, 경유 1,746원 수준으로 집계됐습니다.",
+    "daily": "전일 대비 휘발유 -1원, 경유 -2원으로 하락 흐름입니다.",
+    "weekly": "최근 7일 기준 휘발유 -20원, 경유 -21원으로 하락 흐름입니다.",
+    "monthly": "최근 30일 기준 휘발유 -44원, 경유 -39원으로 하락 흐름입니다.",
     "consumerTip": "완만한 하락 흐름이라면 급하지 않은 주유는 시점을 조금 더 지켜볼 수 있습니다.",
     "note": "공개 유가 데이터를 바탕으로 생성한 참고용 리포트입니다."
   },
   "summary": {
     "ready": true,
-    "seriesCount": 161,
+    "seriesCount": 160,
     "stationTotal": 1007,
     "datasetCount": 51,
-    "generatedAt": "2026-12-20T21:08:31.492Z",
+    "generatedAt": "2026-12-21T14:19:13.631Z",
     "latest": {
-      "gasolineAverage": 1755,
-      "gasolineLowest": 1728,
-      "dieselAverage": 1747,
-      "dieselLowest": 1710
+      "gasolineAverage": 1754,
+      "gasolineLowest": 1723,
+      "dieselAverage": 1746,
+      "dieselLowest": 1713
     },
     "changes": {
       "day": {
-        "gasoline": 0,
-        "diesel": -1
+        "gasoline": -1,
+        "diesel": -2
       },
       "week": {
-        "gasoline": -19,
-        "diesel": -20
+        "gasoline": -20,
+        "diesel": -21
       },
       "month": {
-        "gasoline": -43,
-        "diesel": -38
+        "gasoline": -44,
+        "diesel": -39
       }
     }
   },
@@ -48,9 +48,9 @@
     "attempts": 3,
     "latencyMs": null,
     "reason": "fallback:REQUEST_FAILED",
-    "error": "Gemini request timeout",
-    "apiStatus": null,
-    "httpStatus": null,
+    "error": "Gemini API 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "apiStatus": "UNAVAILABLE",
+    "httpStatus": 503,
     "liveApiCalled": false
   }
 }

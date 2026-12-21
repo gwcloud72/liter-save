@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-20T21:09:02.267Z",
+    "updatedAt": "2026-12-21T14:19:35.380Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -98,36 +98,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "d7e1e6475844fffc",
-      "title": "[더나은미래 경제브리핑] ‘투자의 귀재’ 워런 버핏, 향년 96세로 별세...",
-      "summary": "휘발유는 7.9%, 경유는 13.7% 상승했다. 자동차용 액화석유가스(LPG)는 18.1% 올랐다. 석유류의 전체 물가 상승률 기여도는 0.44%p였다. 재정경제부에 따르면 국내 휘발유 평균 가격은 지난 9월 리터(ℓ)당 1858원, 10월...",
-      "source": "futurechosun.com",
-      "publishedAt": "2026-12-02T09:28:00.000Z",
-      "link": "https://futurechosun.com/?p=168517",
-      "originallink": "https://futurechosun.com/?p=168517",
-      "keyword": "휘발유"
-    },
-    {
-      "id": "481199a3fa2a3296",
-      "title": "경남 소비자물가 3.1% 상승… 전국 두 번째",
-      "summary": "동남지방데이터청이 2일 발표한 ‘2026년 11월 경상남도 소비자물가동향’에 따르면 지난달 도내... 도내 석유류 가격은 12.2% 올라 전국 상승률(11.1%)보다 높았다. 경유(15.0%)와 휘발유(8.9%), 자동차용 LPG(18.6%)가...",
-      "source": "knnews.co.kr",
-      "publishedAt": "2026-12-02T10:04:00.000Z",
-      "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556495",
-      "originallink": "https://www.knnews.co.kr/news/articleView.php?idxno=1556495",
-      "keyword": "휘발유"
-    },
-    {
-      "id": "b9f2f459a1b01d0f",
-      "title": "김장 부담 덜었더니 기름값·관리비가 ‘껑충’…경기 물가 2.7%↑",
-      "summary": "2일 경인지방데이터청이 발표한 ‘2026년 11월 경기도 소비자물가동향’에 따르면 지난달 도내... 자동차용LPG가 18.6% 오른 데 이어 경유와 휘발유 가격도 각각 13.5%, 7.6% 올랐다. 각종 서비스 이용에 드는 비용도...",
-      "source": "kyeonggi.com",
-      "publishedAt": "2026-12-02T11:21:00.000Z",
-      "link": "https://n.news.naver.com/mnews/article/666/0000134878?sid=101",
-      "originallink": "https://www.kyeonggi.com/article/20261202580545",
-      "keyword": "휘발유"
-    },
-    {
       "id": "99ef207e4e984d1f",
       "title": "도 소비자물가지수 상승 둔화...장바구니 물가는 부담",
       "summary": "2일 경인지방데이터청이 발표한 '11월 경기도 소비자물가동향'에 따르면 지난달 소비자물가지수는 1년... 3%) 가격이 뛰었다. 공업제품에서는 컴퓨터(25.1%), 자동차용 LPG(18.6%), 경유(13.5%), 휴대전화기(10.8%), 휘발유(7.6...",
@@ -166,6 +136,36 @@
       "link": "https://www.ekn.kr/web/view.php?key=20261206029011977",
       "originallink": "https://www.ekn.kr/web/view.php?key=20261206029011977",
       "keyword": "휘발유"
+    },
+    {
+      "id": "25b1f315ae295eff",
+      "title": "대전 기름값 하락세 속 체감 부담 '여전'... 지역경제 유류비 압박 지속",
+      "summary": "휘발유는 15%, 경유와 액화석유가스(LPG) 부탄은 각각 25%의 인하율을 유지한다. 정유럽계 한 관계자는 \"대전지역 유가가 전국 평균보다 낮더라도 경유와 휘발유의 절대가격이 높은 수준에 머무르면 운송·물류업종과...",
+      "source": "chungnamilbo.co.kr",
+      "publishedAt": "2026-12-07T01:38:00.000Z",
+      "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=925136",
+      "originallink": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=925136",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "c5125a9687441d4f",
+      "title": "결국 해 넘기는 석유 최고가격제…손실보전 갈등에 커지는 출구 압박",
+      "summary": "상황에서 가격 규제를 일시에 종료할 경우 국내 물가 상승 압력이 커질 수 있다는 우려가 나온다. 다른 한편으로는 정부의 재정 부담 요인도 상존한다. 소비자가 주유소에서 아낀 기름값의 일부를 국가 재정으로...",
+      "source": "edaily.co.kr",
+      "publishedAt": "2026-12-07T07:11:00.000Z",
+      "link": "https://n.news.naver.com/mnews/article/018/0006421485?sid=101",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=03194726645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "keyword": "유류세"
+    },
+    {
+      "id": "eda0b913c12e4d07",
+      "title": "석유최고가격제, 이제 출구를 말할 때 [이런 규제]",
+      "summary": "석유최고가격제는 정유사가 주유소와 대리점에 공급하는 기름값에 정부가 상한을 두는 제도다. 지난 3월... 유류세를 인하하거나 보조금을 지급하는 방식이 아닌, 가격을 직접 통제하는 조치가 아홉 달째 이어지고 있다....",
+      "source": "weekly.chosun.com",
+      "publishedAt": "2026-12-07T19:00:00.000Z",
+      "link": "https://n.news.naver.com/mnews/article/053/0000063678?sid=101",
+      "originallink": "https://weekly.chosun.com/news/articleView.html?idxno=60430",
+      "keyword": "유류세"
     }
   ]
 }
