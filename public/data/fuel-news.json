@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-22T00:06:22.656Z",
+    "updatedAt": "2026-12-22T13:33:16.910Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -98,16 +98,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "99ef207e4e984d1f",
-      "title": "도 소비자물가지수 상승 둔화...장바구니 물가는 부담",
-      "summary": "2일 경인지방데이터청이 발표한 '11월 경기도 소비자물가동향'에 따르면 지난달 소비자물가지수는 1년... 3%) 가격이 뛰었다. 공업제품에서는 컴퓨터(25.1%), 자동차용 LPG(18.6%), 경유(13.5%), 휴대전화기(10.8%), 휘발유(7.6...",
-      "source": "joongboo.com",
-      "publishedAt": "2026-12-02T11:50:00.000Z",
-      "link": "https://www.joongboo.com/news/articleView.html?idxno=363744316",
-      "originallink": "https://www.joongboo.com/news/articleView.html?idxno=363744316",
-      "keyword": "휘발유"
-    },
-    {
       "id": "f91ed27147e17bfb",
       "title": "11월 경남 소비자물가​​​​​​​ 3.1%상승…상승률 전국 2번째",
       "summary": "동남지방데이터청이 2일 발표한 '2026년 11월 경상남도 소비자물가동향'에 따르면 11월 도내... 경유 15.0%, 휘발유 8.9% 등 석유류가 12.2% 뛰었고 자동차용 LPG는 18.6% 올랐다. 내구재는 5.0%, 가공식품은 3.4...",
@@ -148,23 +138,33 @@
       "keyword": "휘발유"
     },
     {
-      "id": "c5125a9687441d4f",
-      "title": "결국 해 넘기는 석유 최고가격제…손실보전 갈등에 커지는 출구 압박",
-      "summary": "상황에서 가격 규제를 일시에 종료할 경우 국내 물가 상승 압력이 커질 수 있다는 우려가 나온다. 다른 한편으로는 정부의 재정 부담 요인도 상존한다. 소비자가 주유소에서 아낀 기름값의 일부를 국가 재정으로...",
-      "source": "edaily.co.kr",
-      "publishedAt": "2026-12-07T07:11:00.000Z",
-      "link": "https://n.news.naver.com/mnews/article/018/0006421485?sid=101",
-      "originallink": "https://www.edaily.co.kr/News/Read?newsId=03194726645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "id": "261c516cb66af63e",
+      "title": "12월 2주 주요 제조업 전망",
+      "summary": "철강 가격 동향(12월 4일 기준, 출처 하나증권 철강금속 Weekly) △ 국내 철강 가격(원/톤) - 열연 유통가... 휘발유·경유 판매 가격은 29주 연속 하락 중. 페트로넷은 12월 2주 국내 제품별 주유소 판매 가격이 12월 1주...",
+      "source": "laborplus.co.kr",
+      "publishedAt": "2026-12-08T12:16:00.000Z",
+      "link": "https://www.laborplus.co.kr/news/articleView.html?idxno=41964",
+      "originallink": "https://www.laborplus.co.kr/news/articleView.html?idxno=41964",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "5cb0dc52007f602b",
+      "title": "[경제포커스] ‘잠깐’이라던 非常이 日常, 그 독이 든 청구서",
+      "summary": "수시 유류세 인하 5년, 출구 잃은 감세 끝낼 줄 모르면 시작할 자격 없어 1997년까지 이 나라 기름값은 정부가 쥐고 있었다. 그 뒤로는 시장이 정했다. 고유가에 시달린 이명박 정부도 알뜰주유소 같은 경쟁 촉진책으로...",
+      "source": "chosun.com",
+      "publishedAt": "2026-12-09T14:51:00.000Z",
+      "link": "https://n.news.naver.com/mnews/article/023/0004014428?sid=110",
+      "originallink": "https://www.chosun.com/opinion/economic_focus/2026/12/09/BV2TFB3DKVHGVC367SOWRRIUEA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
       "keyword": "유류세"
     },
     {
-      "id": "eda0b913c12e4d07",
-      "title": "석유최고가격제, 이제 출구를 말할 때 [이런 규제]",
-      "summary": "석유최고가격제는 정유사가 주유소와 대리점에 공급하는 기름값에 정부가 상한을 두는 제도다. 지난 3월... 유류세를 인하하거나 보조금을 지급하는 방식이 아닌, 가격을 직접 통제하는 조치가 아홉 달째 이어지고 있다....",
-      "source": "weekly.chosun.com",
-      "publishedAt": "2026-12-07T19:00:00.000Z",
-      "link": "https://n.news.naver.com/mnews/article/053/0000063678?sid=101",
-      "originallink": "https://weekly.chosun.com/news/articleView.html?idxno=60430",
+      "id": "9d6315f51eb930fc",
+      "title": "석유 최고가 리터당 60원 인하…내년까지 연장할 듯",
+      "summary": "국제가격 하락에도 소비자가 체감하는 기름값은 사실상 제자리걸음이다. 한국석유공사 오피넷에 따르면... 이 기간 정유사 공급가격이 26.95원 떨어지는 동안 주유소 판매가격은 1.98원 내리는 데 그쳤다. 더 큰 문제는...",
+      "source": "sedaily.com",
+      "publishedAt": "2026-12-11T10:03:00.000Z",
+      "link": "https://n.news.naver.com/mnews/article/011/0004692033?sid=101",
+      "originallink": "https://www.sedaily.com/article/20125818?ref=naver",
       "keyword": "유류세"
     }
   ]
