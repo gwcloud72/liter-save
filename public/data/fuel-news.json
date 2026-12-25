@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-24T22:32:47.872Z",
+    "updatedAt": "2026-12-25T13:07:14.495Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -138,16 +138,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "9d6315f51eb930fc",
-      "title": "석유 최고가 리터당 60원 인하…내년까지 연장할 듯",
-      "summary": "국제가격 하락에도 소비자가 체감하는 기름값은 사실상 제자리걸음이다. 한국석유공사 오피넷에 따르면... 이 기간 정유사 공급가격이 26.95원 떨어지는 동안 주유소 판매가격은 1.98원 내리는 데 그쳤다. 더 큰 문제는...",
-      "source": "sedaily.com",
-      "publishedAt": "2026-12-11T10:03:00.000Z",
-      "link": "https://n.news.naver.com/mnews/article/011/0004692033?sid=101",
-      "originallink": "https://www.sedaily.com/article/20125818?ref=naver",
-      "keyword": "유류세"
-    },
-    {
       "id": "ececa0c169385690",
       "title": "유류세 인하 내년 1월까지…휘발유 122원·경유 145원 혜택, 주유비 아끼...",
       "summary": "앞두고 기름값과 주유비 절약 방법에 관심이 쏠린다. 정부가 수송용 유류세 인하 조치를 2027년 1월 31일까지 연장하면서 휘발유와 경유, 액화석유가스(LPG) 부탄에 대한 세금 인하 혜택이 이어진다. 주유소별 판매가격...",
@@ -165,6 +155,16 @@
       "publishedAt": "2026-12-14T20:56:00.000Z",
       "link": "https://www.todayenergy.kr/news/articleView.html?idxno=306949",
       "originallink": "https://www.todayenergy.kr/news/articleView.html?idxno=306949",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "11cf5b2ad9602372",
+      "title": "최고가 60원 내렸는데…주유소 휘발유는 나흘간 17원만 반영",
+      "summary": "일선 주유소 평균 판매가격에는 인하분 30%도 반영되지 않은 것으로 나타났다.15일 한국석유공사... 깎아주는 유류세 인하 조치도 다음달 31일 끝난다\"며 \"두 조치의 종료 시점이 맞물리면 연초 기름값은 정부...",
+      "source": "news.mtn.co.kr",
+      "publishedAt": "2026-12-15T05:32:00.000Z",
+      "link": "https://news.mtn.co.kr/article/2026121514295249952",
+      "originallink": "https://news.mtn.co.kr/article/2026121514295249952",
       "keyword": "휘발유"
     }
   ]
