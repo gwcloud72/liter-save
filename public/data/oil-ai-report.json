@@ -1,14 +1,14 @@
 {
   "mode": "generated",
-  "provider": "rule-based",
-  "model": null,
-  "generatedAt": "2026-12-25T22:32:18.304Z",
+  "provider": "gemini-3.5-flash+local-rules",
+  "model": "gemini-3.5-flash",
+  "generatedAt": "2026-12-26T12:30:23.775Z",
   "report": {
     "headline": "전국 평균 기준 휘발유 1,750원, 경유 1,743원 수준으로 집계됐습니다.",
-    "daily": "전일 대비 휘발유 -1원, 경유 -2원으로 하락 흐름입니다.",
-    "weekly": "최근 7일 기준 휘발유 -6원, 경유 -5원으로 하락 흐름입니다.",
-    "monthly": "최근 30일 기준 휘발유 -45원, 경유 -38원으로 하락 흐름입니다.",
-    "consumerTip": "완만한 하락 흐름이라면 급하지 않은 주유는 시점을 조금 더 지켜볼 수 있습니다.",
+    "daily": "전일 대비 휘발유 -1원, 경유 0원 변동을 보입니다.",
+    "weekly": "최근 7일 기준 휘발유 -5원, 경유 -5원 변동을 보입니다.",
+    "monthly": "최근 30일 기준 휘발유 -45원, 경유 -38원 변동을 보입니다.",
+    "consumerTip": "주유소별 가격을 비교한 후 이용하는 것을 참고할 수 있습니다.",
     "note": "공개 유가 데이터를 바탕으로 생성한 참고용 리포트입니다."
   },
   "summary": {
@@ -16,20 +16,20 @@
     "seriesCount": 160,
     "stationTotal": 1007,
     "datasetCount": 51,
-    "generatedAt": "2026-12-25T22:31:45.510Z",
+    "generatedAt": "2026-12-26T12:30:06.852Z",
     "latest": {
       "gasolineAverage": 1750,
       "gasolineLowest": 1715,
       "dieselAverage": 1743,
-      "dieselLowest": 1678
+      "dieselLowest": 1713
     },
     "changes": {
       "day": {
         "gasoline": -1,
-        "diesel": -2
+        "diesel": 0
       },
       "week": {
-        "gasoline": -6,
+        "gasoline": -5,
         "diesel": -5
       },
       "month": {
@@ -40,17 +40,23 @@
   },
   "generation": {
     "requestedModel": "gemini-3.5-flash",
-    "model": null,
-    "modelVersion": null,
-    "finishReason": null,
-    "responseId": null,
-    "usage": null,
-    "attempts": 3,
-    "latencyMs": null,
-    "reason": "fallback:REQUEST_FAILED",
-    "error": "Gemini request timeout",
+    "model": "gemini-3.5-flash",
+    "modelVersion": "gemini-3.6-flash",
+    "finishReason": "STOP",
+    "responseId": "XLMva7nlBrzk0PEPocq92A4",
+    "usage": {
+      "promptTokenCount": 520,
+      "candidatesTokenCount": 176,
+      "thoughtsTokenCount": 0,
+      "totalTokenCount": 696,
+      "cachedContentTokenCount": 0
+    },
+    "attempts": 2,
+    "latencyMs": 14263,
+    "reason": "generated",
+    "error": null,
     "apiStatus": null,
-    "httpStatus": null,
-    "liveApiCalled": false
+    "httpStatus": 200,
+    "liveApiCalled": true
   }
 }

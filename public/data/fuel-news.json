@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-25T22:32:21.135Z",
+    "updatedAt": "2026-12-26T12:30:26.575Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -138,16 +138,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "ececa0c169385690",
-      "title": "유류세 인하 내년 1월까지…휘발유 122원·경유 145원 혜택, 주유비 아끼...",
-      "summary": "앞두고 기름값과 주유비 절약 방법에 관심이 쏠린다. 정부가 수송용 유류세 인하 조치를 2027년 1월 31일까지 연장하면서 휘발유와 경유, 액화석유가스(LPG) 부탄에 대한 세금 인하 혜택이 이어진다. 주유소별 판매가격...",
-      "source": "cbci.co.kr",
-      "publishedAt": "2026-12-12T05:10:00.000Z",
-      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635738",
-      "originallink": "https://www.cbci.co.kr/news/articleView.html?idxno=635738",
-      "keyword": "휘발유"
-    },
-    {
       "id": "f223a7f8c089a226",
       "title": "[전망] 새해 1월 국내 LPG 공급가격 '동결' 가능성 우세",
       "summary": "적용될 LPG 가격을 인상하기에는 부담이 따를 수밖에 없다. 먼저 최근 국제유가 동향을 보면 이달 11일... 그럼에도 휘발유·경유 등 타연료 가격은 동결돼 SK가스와 E1 양사 입장에서는 LPG만 홀로 인상하기에...",
@@ -166,6 +156,16 @@
       "link": "https://news.mtn.co.kr/article/2026121514295249952",
       "originallink": "https://news.mtn.co.kr/article/2026121514295249952",
       "keyword": "휘발유"
+    },
+    {
+      "id": "10df17b74d483ae4",
+      "title": "석유 최고가격 60원 인하···내 주유비는? [K-정책 사용법]",
+      "summary": "주유소 판매가격과 정부 최고가격의 차이는? Q. 주유소 기름값, 인하분 반영 시점은? Q. 기름값 오를 때와... 석유 최고가격제, 종료 시점은? Q. 국제유가 하락, 우리 집 난방비도 줄어들까? Q. 유류세 인하, 50ℓ 주유 시...",
+      "source": "ktv.go.kr",
+      "publishedAt": "2026-12-16T04:00:00.000Z",
+      "link": "https://www.ktv.go.kr/content/view?content_id=765669",
+      "originallink": "https://www.ktv.go.kr/content/view?content_id=765669",
+      "keyword": "국제유가"
     }
   ]
 }
