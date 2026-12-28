@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-27T21:56:15.025Z",
+    "updatedAt": "2026-12-28T15:40:33.697Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -148,16 +148,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "10df17b74d483ae4",
-      "title": "석유 최고가격 60원 인하···내 주유비는? [K-정책 사용법]",
-      "summary": "주유소 판매가격과 정부 최고가격의 차이는? Q. 주유소 기름값, 인하분 반영 시점은? Q. 기름값 오를 때와... 석유 최고가격제, 종료 시점은? Q. 국제유가 하락, 우리 집 난방비도 줄어들까? Q. 유류세 인하, 50ℓ 주유 시...",
-      "source": "ktv.go.kr",
-      "publishedAt": "2026-12-16T04:00:00.000Z",
-      "link": "https://www.ktv.go.kr/content/view?content_id=765669",
-      "originallink": "https://www.ktv.go.kr/content/view?content_id=765669",
-      "keyword": "국제유가"
-    },
-    {
       "id": "e6b60c0344cdbb1d",
       "title": "주유소 기름값 31주째 하락···내년 유가 안정 기대감 ‘솔솔’",
       "summary": "◇ 7개월 넘게 떨어진 주유소 기름값···휘발유·경유 가격차 9.3원 19일 한국석유공사 유가정보시스템... 유류세 정책과 달러-원 환율도 살펴야 한다. 정부가 유류세 인하폭을 축소하거나 원화 약세 현상이 지속될...",
@@ -165,6 +155,16 @@
       "publishedAt": "2026-12-19T04:48:00.000Z",
       "link": "https://www.ekn.kr/web/view.php?key=20261219026205667",
       "originallink": "https://www.ekn.kr/web/view.php?key=20261219026205667",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "19dda2b6bd352dc4",
+      "title": "가격 4,999만 원에 통했다…테슬라, 수입차 최초 연간 10만 대 돌파",
+      "summary": "산업통상부가 지난 17일 발표한 '11월 자동차산업 동향'에 따르면 테슬라 모델Y는 올해 1~11월 누적... 1%로, 휘발유·경유·LPG 등 내연기관차(48.2%)를 처음으로 추월했다. 한편 한국수입자동차협회와...",
+      "source": "gukjenews.com",
+      "publishedAt": "2026-12-20T01:30:00.000Z",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787330",
+      "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3787330",
       "keyword": "휘발유"
     }
   ]
