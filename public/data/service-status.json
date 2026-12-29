@@ -1,22 +1,22 @@
 {
   "project": "liter-save",
-  "generatedAt": "2026-12-29T01:32:37.654Z",
+  "generatedAt": "2026-12-29T14:37:14.461Z",
   "status": "ready",
   "score": 100,
   "summary": "OPINET 가격 데이터가 운영 기준입니다.",
   "data": {
     "source": "한국석유공사 오피넷 Open API",
-    "runGeneratedAt": "2026-12-29T01:31:55.868Z",
-    "dataAsOf": "2026-12-29T01:29:44.364Z",
-    "ageHours": 0.04813222222222222,
+    "runGeneratedAt": "2026-12-29T14:36:35.674Z",
+    "dataAsOf": "2026-12-29T14:34:24.574Z",
+    "ageHours": 0.04718694444444444,
     "datasetCount": 51,
     "liveDatasetCount": 51,
     "cachedDatasetCount": 0,
     "stationCount": 1007,
     "regionCount": 17,
     "fuelCount": 3,
-    "snapshots": 160,
-    "reportGeneratedAt": "2026-12-29T01:32:27.853Z",
+    "snapshots": 159,
+    "reportGeneratedAt": "2026-12-29T14:37:04.122Z",
     "newsCount": 16
   },
   "checks": [
@@ -43,12 +43,12 @@
     {
       "name": "가격 기준시각",
       "status": "pass",
-      "detail": "2026.12.29 10:29, 0.0시간 전"
+      "detail": "2026.12.29 23:34, 0.0시간 전"
     },
     {
       "name": "가격 이력",
       "status": "pass",
-      "detail": "160개 스냅샷"
+      "detail": "159개 스냅샷"
     },
     {
       "name": "유가 뉴스",

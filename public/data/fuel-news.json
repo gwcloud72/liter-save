@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-29T01:32:30.572Z",
+    "updatedAt": "2026-12-29T14:37:07.297Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -148,16 +148,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "e6b60c0344cdbb1d",
-      "title": "주유소 기름값 31주째 하락···내년 유가 안정 기대감 ‘솔솔’",
-      "summary": "◇ 7개월 넘게 떨어진 주유소 기름값···휘발유·경유 가격차 9.3원 19일 한국석유공사 유가정보시스템... 유류세 정책과 달러-원 환율도 살펴야 한다. 정부가 유류세 인하폭을 축소하거나 원화 약세 현상이 지속될...",
-      "source": "ekn.kr",
-      "publishedAt": "2026-12-19T04:48:00.000Z",
-      "link": "https://www.ekn.kr/web/view.php?key=20261219026205667",
-      "originallink": "https://www.ekn.kr/web/view.php?key=20261219026205667",
-      "keyword": "휘발유"
-    },
-    {
       "id": "19dda2b6bd352dc4",
       "title": "가격 4,999만 원에 통했다…테슬라, 수입차 최초 연간 10만 대 돌파",
       "summary": "산업통상부가 지난 17일 발표한 '11월 자동차산업 동향'에 따르면 테슬라 모델Y는 올해 1~11월 누적... 1%로, 휘발유·경유·LPG 등 내연기관차(48.2%)를 처음으로 추월했다. 한편 한국수입자동차협회와...",
@@ -165,6 +155,16 @@
       "publishedAt": "2026-12-20T01:30:00.000Z",
       "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787330",
       "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3787330",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "6ee31188b7c614c2",
+      "title": "[위클리오늘] 12월 건설자재지수 4개월 연속 하락···올해 최대 낙폭",
+      "summary": "전선류 가격이 크게 하락한 영향이다. 한국물가정보가 21일 내놓은 'KPI 물가동향 보고서'에 따르면 12월... 휘발유와 경유는 리터당 각각 1926원, 1906원으로 전월과 같은 수준을 유지했다. LPG는 국제 수입가격이...",
+      "source": "weeklytoday.com",
+      "publishedAt": "2026-12-21T01:56:00.000Z",
+      "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806280",
+      "originallink": "http://www.weeklytoday.com/news/articleView.html?idxno=806280",
       "keyword": "휘발유"
     }
   ]
