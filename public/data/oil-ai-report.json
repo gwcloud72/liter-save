@@ -1,14 +1,14 @@
 {
   "mode": "generated",
-  "provider": "rule-based",
-  "model": null,
-  "generatedAt": "2026-12-29T23:08:40.275Z",
+  "provider": "gemini-3.5-flash+local-rules",
+  "model": "gemini-3.5-flash",
+  "generatedAt": "2026-12-30T13:44:12.622Z",
   "report": {
-    "headline": "전국 평균 기준 휘발유 1,743원, 경유 1,734원 수준으로 집계됐습니다.",
-    "daily": "전일 대비 휘발유 -6원, 경유 -8원으로 하락 흐름입니다.",
-    "weekly": "최근 7일 기준 휘발유 -9원, 경유 -10원으로 하락 흐름입니다.",
-    "monthly": "최근 30일 기준 휘발유 -52원, 경유 -47원으로 하락 흐름입니다.",
-    "consumerTip": "완만한 하락 흐름이라면 급하지 않은 주유는 시점을 조금 더 지켜볼 수 있습니다.",
+    "headline": "전국 평균 기준 휘발유 1743원, 경유 1737원 수준으로 집계됐습니다.",
+    "daily": "전일 대비 휘발유 0원, 경유 -1원입니다.",
+    "weekly": "최근 7일 기준 휘발유 -9원, 경유 -7원입니다.",
+    "monthly": "최근 30일 기준 휘발유 -52원, 경유 -43원입니다.",
+    "consumerTip": "주유소별 최저가 가격을 비교하여 주유 시점을 참고할 수 있습니다.",
     "note": "공개 유가 데이터를 바탕으로 생성한 참고용 리포트입니다."
   },
   "summary": {
@@ -16,41 +16,47 @@
     "seriesCount": 159,
     "stationTotal": 1007,
     "datasetCount": 51,
-    "generatedAt": "2026-12-29T23:08:12.533Z",
+    "generatedAt": "2026-12-30T13:43:43.335Z",
     "latest": {
       "gasolineAverage": 1743,
       "gasolineLowest": 1684,
-      "dieselAverage": 1734,
-      "dieselLowest": 1330
+      "dieselAverage": 1737,
+      "dieselLowest": 1688
     },
     "changes": {
       "day": {
-        "gasoline": -6,
-        "diesel": -8
+        "gasoline": 0,
+        "diesel": -1
       },
       "week": {
         "gasoline": -9,
-        "diesel": -10
+        "diesel": -7
       },
       "month": {
         "gasoline": -52,
-        "diesel": -47
+        "diesel": -43
       }
     }
   },
   "generation": {
     "requestedModel": "gemini-3.5-flash",
-    "model": null,
-    "modelVersion": null,
-    "finishReason": null,
-    "responseId": null,
-    "usage": null,
+    "model": "gemini-3.5-flash",
+    "modelVersion": "gemini-3.6-flash",
+    "finishReason": "STOP",
+    "responseId": "qwo1a-SUEMCfo_UPhtPekAw",
+    "usage": {
+      "promptTokenCount": 520,
+      "candidatesTokenCount": 165,
+      "thoughtsTokenCount": 0,
+      "totalTokenCount": 685,
+      "cachedContentTokenCount": 0
+    },
     "attempts": 3,
-    "latencyMs": null,
-    "reason": "fallback:REQUEST_FAILED",
-    "error": "Gemini API 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "apiStatus": "UNAVAILABLE",
-    "httpStatus": 503,
-    "liveApiCalled": false
+    "latencyMs": 28272,
+    "reason": "generated",
+    "error": null,
+    "apiStatus": null,
+    "httpStatus": 200,
+    "liveApiCalled": true
   }
 }
