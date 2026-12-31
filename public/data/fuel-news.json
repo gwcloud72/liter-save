@@ -2,7 +2,7 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "liter",
-    "updatedAt": "2026-12-30T23:19:23.005Z",
+    "updatedAt": "2026-12-31T13:57:42.976Z",
     "queryCount": 4,
     "itemCount": 16
   },
@@ -88,16 +88,6 @@
       "keyword": "휘발유"
     },
     {
-      "id": "f91ed27147e17bfb",
-      "title": "11월 경남 소비자물가​​​​​​​ 3.1%상승…상승률 전국 2번째",
-      "summary": "동남지방데이터청이 2일 발표한 '2026년 11월 경상남도 소비자물가동향'에 따르면 11월 도내... 경유 15.0%, 휘발유 8.9% 등 석유류가 12.2% 뛰었고 자동차용 LPG는 18.6% 올랐다. 내구재는 5.0%, 가공식품은 3.4...",
-      "source": "gnnews.co.kr",
-      "publishedAt": "2026-12-02T12:08:00.000Z",
-      "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=650816",
-      "originallink": "https://www.gnnews.co.kr/news/articleView.html?idxno=650816",
-      "keyword": "휘발유"
-    },
-    {
       "id": "011cd1cd492a9ddf",
       "title": "기름값 상승에 울산물가 두달째 3%대",
       "summary": "2일 동남지방데이터청이 발표한 '2026년 11월 울산 소비자물가동향'에 따르면, 지난달 울산의... 세부 품목별로 경유가 13.9% 올랐고, 휘발유(8.5%)와 자동차용LPG(2.9%) 가격도 줄상승했다. 서비스 물가 역시 1년 전보다...",
@@ -165,6 +155,16 @@
       "publishedAt": "2026-12-21T01:56:00.000Z",
       "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806280",
       "originallink": "http://www.weeklytoday.com/news/articleView.html?idxno=806280",
+      "keyword": "휘발유"
+    },
+    {
+      "id": "0fb35f31c630cece",
+      "title": "비철금속·전선 급락에 12월 건설자재지수 4개월 연속 하락",
+      "summary": "12월 기준 리터당 휘발유 가격은 1,926원, 경유는 1,906원으로 전년 동월 대비 각각 0.92%, 6.03% 상승한 수준에 머물렀다. LPG 일반용은 지난 10월(80원/kg)과 11월(60원/kg) 연속 인상에 따른 소비자 부담을 고려해...",
+      "source": "mtnews.net",
+      "publishedAt": "2026-12-21T02:10:00.000Z",
+      "link": "https://www.mtnews.net/news/articleView.html?idxno=26892",
+      "originallink": "https://www.mtnews.net/news/articleView.html?idxno=26892",
       "keyword": "휘발유"
     }
   ]
