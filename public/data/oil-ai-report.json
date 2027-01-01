@@ -2,12 +2,12 @@
   "mode": "generated",
   "provider": "rule-based",
   "model": null,
-  "generatedAt": "2026-12-31T23:13:12.025Z",
+  "generatedAt": "2027-01-01T14:33:57.040Z",
   "report": {
-    "headline": "전국 평균 기준 휘발유 1,747원, 경유 1,739원 수준으로 집계됐습니다.",
-    "daily": "전일 대비 휘발유 +4원, 경유 +2원으로 상승 흐름입니다.",
-    "weekly": "최근 7일 기준 휘발유 -4원, 경유 -4원으로 하락 흐름입니다.",
-    "monthly": "최근 30일 기준 휘발유 -50원, 경유 -45원으로 하락 흐름입니다.",
+    "headline": "전국 평균 기준 휘발유 1,745원, 경유 1,740원 수준으로 집계됐습니다.",
+    "daily": "전일 대비 휘발유 +3원, 경유 +4원으로 상승 흐름입니다.",
+    "weekly": "최근 7일 기준 휘발유 -5원, 경유 -3원으로 하락 흐름입니다.",
+    "monthly": "최근 30일 기준 휘발유 -52원, 경유 -45원으로 하락 흐름입니다.",
     "consumerTip": "완만한 하락 흐름이라면 급하지 않은 주유는 시점을 조금 더 지켜볼 수 있습니다.",
     "note": "공개 유가 데이터를 바탕으로 생성한 참고용 리포트입니다."
   },
@@ -16,24 +16,24 @@
     "seriesCount": 159,
     "stationTotal": 1007,
     "datasetCount": 51,
-    "generatedAt": "2026-12-31T23:12:39.032Z",
+    "generatedAt": "2027-01-01T14:33:30.281Z",
     "latest": {
-      "gasolineAverage": 1747,
-      "gasolineLowest": 1709,
-      "dieselAverage": 1739,
-      "dieselLowest": 1674
+      "gasolineAverage": 1745,
+      "gasolineLowest": 1708,
+      "dieselAverage": 1740,
+      "dieselLowest": 1697
     },
     "changes": {
       "day": {
-        "gasoline": 4,
-        "diesel": 2
+        "gasoline": 3,
+        "diesel": 4
       },
       "week": {
-        "gasoline": -4,
-        "diesel": -4
+        "gasoline": -5,
+        "diesel": -3
       },
       "month": {
-        "gasoline": -50,
+        "gasoline": -52,
         "diesel": -45
       }
     }
